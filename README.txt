@@ -1,3 +1,5 @@
+https://acuityinstruments.com/
+
 1. Use input.csv to add product URLs
 2. Add ?currency=gbp to URLs to get the correct price in GBP
 3. handle is unique product identifier
